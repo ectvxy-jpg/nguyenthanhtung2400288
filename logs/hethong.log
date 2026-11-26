@@ -3,12 +3,12 @@
 ==========================================
 Ten nguoi dung    : nguyenthanhtung2400288
 Ten may tinh      : DESKTOP-9APLH7L
-Ngay gio hien tai : 2026-11-26 09:38:00
+Ngay gio hien tai : 2026-11-26 09:48:51
 Phien ban Kernel  : 6.18.58.1-microsoft-standard-WSL2
 
 --- Dung luong RAM ---
                total        used        free      shared  buff/cache   available
-Mem:           7.7Gi       546Mi       7.0Gi       4.1Mi       262Mi       7.1Gi
+Mem:           7.7Gi       556Mi       7.0Gi       4.1Mi       277Mi       7.1Gi
 Swap:          2.0Gi          0B       2.0Gi
 
 --- Dung luong o dia ---
